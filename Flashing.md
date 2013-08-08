@@ -5,10 +5,12 @@ WARNING: Do not connect motor power while plugged in to UART1. Having both conne
 1. Start with the usb/uart adapter disconnected from the PC. 
 
 2. Connect UART1:
- 	* a. On most adapters (including the ) TX to RX and RX to TX 
-*  	  (some adapters work with TX-TX and RX-RX instead)
-*  	b. Ground
-*  	c. 3.3v power (do not use 5v)*
+
+i. On most adapters (including PL2303-based) connect TX to RX and RX to TX. Some adapters work with TX and RC uncrossed.
+
+ii. Ground
+
+iii. 3.3v power (do not use 5v)*
 	
 3. Jumper on Boot0, leave Boot1 and NRST unjumpered. You can bridge NRST any time if you want to reboot.
 
