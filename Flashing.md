@@ -6,7 +6,7 @@ i. Start with the usb/uart adapter disconnected from the PC.
 
 ii. Connect UART1:
 
-1. On most adapters (including PL2303-based) connect TX to RX and RX to TX. Some adapters work with TX and RC uncrossed.
+1. On most adapters (including PL2303-based) connect TX to RX and RX to TX. Some adapters work with TX and RX uncrossed.
 
 2. Ground
 
