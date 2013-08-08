@@ -34,4 +34,5 @@ See [stm32flash](https://code.google.com/p/stm32flash/) (requires compling, work
 Disconnect from UART1 when the process completes. WARNING: Do not connect motor power until UART1 is disconnected. Having both connected at the same time will blow a FET and possibly damage other components. 
 
 *Some v1.2 boards have two resistors on the back. These must be removed when using 3.3v. 
+
 **Version 2.6 may give you problems. Use v2.5 or 2.2.
