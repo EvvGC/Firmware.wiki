@@ -18,7 +18,7 @@ iv. Plug usb/uart into PC. There will be no light on the evv board.
 
 **On Windows:**
 
-5a. Launch STM Flash Demo**:
+Launch STM Flash Demo**:
 	Esnure the correct COM port is selected 
 	Parity should be set to even (this is default).
 	152000 baud
@@ -28,9 +28,10 @@ _Note: Some people have found it's necessary to hit the nrst reboot just prior t
 	
 **On Linux:**
 
-5b. See [stm32flash](https://code.google.com/p/stm32flash/) (requires compling, works via terminal)
+See [stm32flash](https://code.google.com/p/stm32flash/) (requires compling, works via terminal)
 	
-6. When it's working, a green light will come on. Disconnect from UART1 when the process completes. Do not connect motor power until UART1 is disconnected. Having both connected at the same time will blow a FET and possibly damage other components. 
+**When flashing is done**
+Disconnect from UART1 when the process completes. WARNING: Do not connect motor power until UART1 is disconnected. Having both connected at the same time will blow a FET and possibly damage other components. 
 
 *Some v1.2 boards have two resistors on the backside. These must be removed when using 3.3v. 	
 **Version 2.6 may give you problems. Use v2.5 or 2.2.
