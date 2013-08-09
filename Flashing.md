@@ -19,10 +19,10 @@ iv. Plug usb/uart into PC. There will be no light on the evv board.
 **On Windows:**
 
 Launch STM Flash Demo**:
-	Ensure the correct COM port is selected 
-	Parity should be set to even (this is default).
-	152000 baud
-	Click Next>Next>Next>Next
+	* Ensure the correct COM port is selected 
+* 	Parity should be set to even (this is default).
+* 	152000 baud
+* 	Click Next>Next>Next>Next
 
 _Note: Some people have found it's necessary to hit the nrst reboot just prior to clicking the first "next"._
 	
