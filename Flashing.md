@@ -6,11 +6,9 @@ i. Start with the usb/uart adapter disconnected from the PC.
 
 ii. Connect UART1:
 
-1. On most adapters (including CP2101-based) connect TX to RX and RX to TX. Some adapters work with TX and RX uncrossed.
-
-2. Ground
-
-3. 3.3v power (do not use 5v)*
+* On most adapters (including CP2101-based) connect TX to RX and RX to TX. Some adapters work with TX and RX uncrossed.
+* Ground
+* 3.3v power (do not use 5v)*
 	
 iii. Jumper on Boot0, leave Boot1 and NRST unjumpered. You can bridge NRST any time if you want to reboot.
 
