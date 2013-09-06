@@ -10,7 +10,7 @@ After that you will be able to flash firmware with a simple single command.
 
 ## Installing USB Bootloader
 Download this BIN file (LINK to be provided!) and flash it to your evvgc board via UART1. Do not connect IMU nor USB yet.
-**DO NOT CONNECT LIPO**, or you will destroy your board!
+**DO NOT CONNECT LIPO**, or you will damage your board!
 
 Once you flash it and restart your board, main led should blink all the time, pretty fast (about 10 times per second). If it doesn't it means your board isn't properly flashed.
 
