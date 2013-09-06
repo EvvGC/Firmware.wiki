@@ -6,8 +6,8 @@ As of 2013/8/18 I know of now commercially available 1.3 boards, they are comple
 
 # 1.2/1.3 boards
 PWM is running at 18khz on the 0.3g and up firmware, up from the 8khz that was in the 0.3e and below used.
-Autopan was working on Yaw axis only in 0.3e and below, in 0.3g and above, I believe it was also enabled on one of the other axis.
-RX control works on 2 of the axis (I'll have to check the code to see which unless someone knows?)
+Autopan was working on Yaw axis only in all releases of software.
+RX control works on the Pitch axis only on 0.3e/g.  On the experimental branch, it's working on both Pitch and Yaw on AUX4/3 respectively.
 
 **Hardware**
 All hardware files are located in the github repo
@@ -23,7 +23,7 @@ NOTE on the firmware repos.... The *master branch* is the latest 0.3g firmware s
 
 The original firmware is in the original-src directory
 
-The *Experimental* branch is just that, use at your own risk... I has a number of fixes to the original source that correct a number of time, timer, deadband issues... But it's very early in it's testing and one user experienced a hardware problem that we've be unable to determine if software caused. Others are using it just with no issues.... 
+The *Experimental* branch is just that, use at your own risk... I has a number of fixes to the original source that correct a number of time, timer, deadband issues... 
 
 **IMU**
 - ONLY support for the MPU 6050 I2C sensor.... Other I2C only sensors could be used, but software only supports the MPU 6050 at the moment... (In theory the 6000 would work two, but only on the I2C bus)
@@ -39,10 +39,6 @@ The *Experimental* branch is just that, use at your own risk... I has a number o
 - 2S - not sure I'd go this low, but probably would work in a pinch
 - 3S - sweet spot most likely
 - 4S - 1.2 board may have some issues here as some components were only spec'd at 15V
-
- **1.3 only**
-- 5S - needs further testing, will most likely be the max on a 1.3 board
-- 6S - in theory this should work... HOWEVER, the 3v3 regulator and the filter cap on the motor side of things are only rated to 25V. There are some other components, but they should all be on the 3v3 buss that are rated at 15v... I need to check a couple of diodes on the high power bus to make sure everything is rated to at least 25v... The FET's all max out at 30 so nothing larger than 6S (and one user showed signs of smoke when instantly connecting a 6S battery).... For now, I would stay away from 6S and only 5 or 6 on the 1.3 board, it will smoke components on the 1.2 board. (even at 25V, there is no margin with some of the components on the high power bus 6S lipo is 24.x and most items are rated to 25v only).
 
 ### How-To
 * [How to flash the evvgc firmware](https://github.com/EvvGC/Firmware/wiki/Flashing)
