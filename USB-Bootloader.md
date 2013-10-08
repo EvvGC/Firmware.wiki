@@ -9,10 +9,11 @@ After that you will be able to flash firmware with a simple single command.
 
 
 ## Installing USB Bootloader
-Download this BIN file (LINK to be provided!) and flash it to your evvgc board via UART1. Do not connect IMU nor USB yet.
 **DO NOT CONNECT LIPO**, or you will damage your board!
+Download the BIN file in the bootloader directory and flash it to your evvgc board via UART1. Do not connect IMU nor USB yet.
 
-Once you flash the bootloader and restart your board, the main led should blink at a constant rate (about 10 times per second). If it doesn't it means your board isn't properly flashed.
+Once you flash the bootloader and restart your board, the main led should blink at a constant rate (about 10 times per second). If it doesn't it means your board isn't properly flashed repeat the bootloader flash.
+If successful remove your usb/serial adapter from UART1 *hopefully* you shouldn't need it any more :)
 
 ## Bootloader drivers
 The easiest method for Windows users is:
@@ -26,12 +27,19 @@ The easiest method for Windows users is:
 * Make sure Windows Device Manager detected the device properly - it should be listed under "Universal Serial Bus Devices" with the device name "Maple 003". If it's not, repeat the procedure.
 
 ## Virtual Com Port (VCP) Drivers
-With your controller not connected to your PC, Go to http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257938?s_searchtype=keyword, download and install the driver
+With your controller *not* connected to your PC, Go to http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257938?s_searchtype=keyword, download and install the driver
 
 ## Firmware building and flashing
-While being at setup/ project directory, issue the following command:
+While being at the EvvGC project directory, issue the following command:
 
-`flashDFUSe.bat STM32Gimbal.USB.bin`
+`make` (or cs-make whichever you use) - this will build the latest version of the sources... Please make sure you have a make tool as referenced in either of the installation instruction files in the Documentation directory
 
-where STM32Gimbal.USB.bin is the firmware file name, built via eclipse or downloaded
+Once you have a valid STM32Gimbal.USB.bin file in the out directory (produced from the above command) type the following also from the EvvGC project directory.  Make sure you EvvGC controller is plugged into usb and powered if a 1.2 board.
+
+`flashDFUSe.bat`
+
+You should see some status information on your screen as the flashing process occurs.  Included in this is a hash bar display of the blocks being written while the processor is being flashed.
+
+If you want to bypass building the actual sources.  Get the latest STM32Gimbal.USB.bin file from the built-versions directory and copy it to the out directory, if the out directory doesn't exist, just make one under the EvvGC project directory.
+
 
