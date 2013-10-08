@@ -40,6 +40,7 @@ Once you have a valid STM32Gimbal.USB.bin file in the out directory (produced fr
 
 You should see some status information on your screen as the flashing process occurs.  Included in this is a hash bar display of the blocks being written while the processor is being flashed.
 
-If you want to bypass building the actual sources.  Get the latest STM32Gimbal.USB.bin file from the built-versions directory and copy it to the out directory, if the out directory doesn't exist, just make one under the EvvGC project directory.  Then from the EvvGC project directory you can type `flashDFUSe.bat` and that should flash your board.
+### Note: If you want to bypass building the actual sources. ###
+Get the latest STM32Gimbal.USB.bin file from the built-versions directory and copy it to the out directory, if the out directory doesn't exist, just make one under the EvvGC project directory.  Then from the EvvGC project directory you can type `flashDFUSe.bat` and that should flash your board.
 
 
