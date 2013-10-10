@@ -34,6 +34,8 @@ With your controller *not* connected to your PC, Go to http://www.st.com/web/en/
 ## Firmware building and flashing
 ### You will need to clone this repo in order to use these steps ###
 
+**For now I would stay with RULE #1 don't have lipo connected when you flash, this rule may be removed in the future because in theory we don't do anything to the UART1 lines with a usb flash, but I'd rather you be safe than sorry!**
+
 Open a command window (dos box) and move to the main EvvGC project directory, issue the following command:
 `make` (or `cs-make` whichever you use) - this will build the latest version of the sources... Please make sure you have a make tool as referenced in either of the installation instruction files in the Documentation directory
 
