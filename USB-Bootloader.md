@@ -32,8 +32,9 @@ The easiest method for Windows users is:
 With your controller *not* connected to your PC, Go to http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1533/PF257938?s_searchtype=keyword, download and install the driver
 
 ## Firmware building and flashing
-While being at the EvvGC project directory, issue the following command:
+### You will need to clone this repo in order to use these steps ###
 
+Open a command window (dos box) and move to the main EvvGC project directory, issue the following command:
 `make` (or `cs-make` whichever you use) - this will build the latest version of the sources... Please make sure you have a make tool as referenced in either of the installation instruction files in the Documentation directory
 
 Once you have a valid STM32Gimbal.USB.bin file in the out directory (produced from the above command) type the following also from the EvvGC project directory.  Make sure your EvvGC controller is plugged into usb and powered if a 1.2 version board.
