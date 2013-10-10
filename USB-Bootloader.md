@@ -12,8 +12,10 @@ After that you will be able to flash firmware with a simple single command.
 **DO NOT CONNECT LIPO**, or you will damage your board!
 Download the BIN file in the bootloader directory and flash it to your evvgc board via UART1. Do not connect IMU nor USB yet.
 
+The Bootloader is located in the /bootloader directory of this git repo, it's called `maple_boot.bin`.  You flash it the same way you flash any other code - via UART1 and the st flash tool... Make sure you check global erase when you do this.
+
 Once you flash the bootloader and restart your board, the main led should blink at a constant rate (about 10 times per second). If it doesn't it means your board isn't properly flashed repeat the bootloader flash.
-If successful remove your usb/serial adapter from UART1 *hopefully* you shouldn't need it any more :)
+If successful remove your usb/serial adapter from UART1 *hopefully* you won't need it any more :)
 
 ## Bootloader drivers
 The easiest method for Windows users is:
