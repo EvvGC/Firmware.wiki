@@ -1,4 +1,4 @@
-**Caution! This page is under construction!**
+**Caution! This page is under construction! and it's windows specific at the moment **
 
 To have your board fully USB functional, a few steps must be completed. The initial steps (to be done **ONCE** only) are:
 * Flashing the board with USB Bootloader
