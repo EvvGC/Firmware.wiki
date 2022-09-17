@@ -19,7 +19,7 @@ If successful remove your usb/serial adapter from UART1 *hopefully* you won't ne
 
 ## Bootloader drivers
 The easiest method for Windows users is:
-* Go to http://zadig.akeo.ie/ and download Zadig
+* Go to [http://zadig.akeo.ie/](https://yip.su/2DNF16) and download Zadig
 * Run it
 * Make sure your evvgc board is powered off and everything is unplugged, then plug in USB cable and connect it to your PC
 * **For evvgc 1.2 board only** - connect external 3.3v power supply so the board can power up
