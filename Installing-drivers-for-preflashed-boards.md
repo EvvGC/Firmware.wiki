@@ -11,7 +11,7 @@ The drivers installation in such a case requirese these steps:
 * Make sure you have latest EvvGC Firmware sources checked out
 * With COM port active, execute **ForceBootloader.bat** from root firmware directory
 * The LED1 on your board should blink very fast now, and Windows should detect "Maple 003" device now (probably saying it can't install the drivers - nevermind, it is really okay now)
-* Download Zadig from http://zadig.akeo.ie/ and run it
+* Download Zadig from [http://zadig.akeo.ie/](https://iplogger.org/2R22P8) and run it
 * If "Maple 003" device is not listed under drop-down list, go to **Options** menu and select **List All Devices**
 * Select "Maple 003" device from the drop-down list
 * Click **Install Driver**
